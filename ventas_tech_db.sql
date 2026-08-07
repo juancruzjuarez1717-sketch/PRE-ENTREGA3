@@ -10,7 +10,7 @@ USE Ventas_Tech_BD;
 
 -- DROP TABLE
 DROP TABLE IF EXISTS ventas;
-DROP TABLE IF EXISTS prodcutos;
+DROP TABLE IF EXISTS productos;
 DROP TABLE IF EXISTS categorias;
 DROP TABLE IF EXISTS clientes;
 
